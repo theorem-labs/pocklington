@@ -28,6 +28,7 @@ Require Import lemmas.
 Require Import natZ.
 Require Import exp.
 Require Import divides.
+Require Import compat.
 
 (** (Mod a b n) means (a = b (mod n)) *)
 

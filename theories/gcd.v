@@ -29,6 +29,7 @@ Require Import lemmas.
 Require Import natZ.
 Require Import divides.
 Require Import modulo.
+Require Import compat.
 
 (** * Linear combinations. *)
 

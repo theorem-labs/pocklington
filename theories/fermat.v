@@ -34,6 +34,7 @@ Require Import divides.
 Require Import prime.
 Require Import modulo.
 Require Import modprime.
+Require Import compat.
 
 (** * No double elements modulo p. *)
 

@@ -26,6 +26,7 @@ Global Set Asymmetric Patterns.
 
 Require Import ZArith.
 Require Import EqNat.
+Require Import compat.
 
 Lemma predminus1 : forall n : nat, pred n = n - 1.
 Proof.

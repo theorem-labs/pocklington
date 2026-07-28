@@ -25,6 +25,7 @@
 Require Import Arith.
 Require Import ZArith.
 Require Import EqNat.
+Require Import compat.
 
 (** Checks that all nats before n are P *)
 
@@ -402,37 +403,16 @@ Proof.
    intro. intro. elim H0. assumption. injection H2. intro. assumption.
 Qed.
 
-Lemma zeq_bool_eq : forall x y : Z, x = y <-> Zeq_bool x y = true.
+Lemma zeq_bool_eq : forall x y : Z, x = y <-> Z.eqb x y = true.
 Proof.
-   intros. elim (Zcompare_Eq_iff_eq x y). intros. unfold Zeq_bool in |- *. split.
-
-   (* -> *)
-   intro. rewrite H0.
-   reflexivity. assumption.
-
-   (* <- *)
-   intro. apply H. generalize H1.
-   elim (x ?= y)%Z.
-   intro. reflexivity.
-   intro. discriminate H2.
-   intro. discriminate H2.
+   intros x y. split.
+   apply (proj2 (Z.eqb_eq x y)).
+   apply (proj1 (Z.eqb_eq x y)).
 Qed.
 
-Lemma zeq_bool_neq : forall x y : Z, x <> y <-> Zeq_bool x y = false.
+Lemma zeq_bool_neq : forall x y : Z, x <> y <-> Z.eqb x y = false.
 Proof.
-   intros. elim (Zcompare_Eq_iff_eq x y). intros. unfold Zeq_bool in |- *. split.
-
-   (* -> *)
-   generalize H0. generalize H. elim (x ?= y)%Z.
-   intros. elim H3. apply H1. reflexivity.
-   intros. reflexivity.
-   intros. reflexivity.
-
-   (* <- *)
-   intros. generalize H1. generalize H0. elim (x ?= y)%Z.
-   intros. discriminate H3.
-   intros. intro. cut (Datatypes.Lt = Datatypes.Eq). discriminate.
-   apply H2. assumption.
-   intros. intro. cut (Datatypes.Gt = Datatypes.Eq). discriminate.
-   apply H2. assumption.
+   intros x y. split.
+   apply (proj2 (Z.eqb_neq x y)).
+   apply (proj1 (Z.eqb_neq x y)).
 Qed.

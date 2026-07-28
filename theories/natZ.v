@@ -27,6 +27,7 @@ Require Import ZArith.
 Require Import EqNat.
 
 Require Import lemmas.
+Require Import compat.
 
 Lemma abs_opp : forall x : Z, Z.abs_nat x = Z.abs_nat (- x).
 Proof.

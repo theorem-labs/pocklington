@@ -26,6 +26,7 @@ Require Import ZArith.
 
 Require Import lemmas.
 Require Import natZ.
+Require Import compat.
 
 (** * Exponential function with exponent in nat. *)
 

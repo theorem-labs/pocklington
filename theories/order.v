@@ -37,6 +37,7 @@ Require Import prime.
 Require Import modulo.
 Require Import modprime.
 Require Import fermat.
+Require Import compat.
 
 (** (Order b q p) means the order of b is q in multgroup(Z_p). *)
 

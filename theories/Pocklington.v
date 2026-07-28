@@ -36,3 +36,4 @@ Require Export modprime.
 Require Export fermat.
 Require Export order.
 Require Export pock.
+Require Export compat.

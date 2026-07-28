@@ -1,6 +1,7 @@
 -R theories Pocklington
 
 theories/Pocklington.v
+theories/compat.v
 theories/dec.v
 theories/divides.v
 theories/exp.v

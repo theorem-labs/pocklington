@@ -29,6 +29,7 @@ Require Import lemmas.
 Require Import natZ.
 Require Import dec.
 Require Import exp.
+Require Import compat.
 
 (** * Division on nat *)
 

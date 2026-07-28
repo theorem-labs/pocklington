@@ -36,6 +36,7 @@ Require Import modulo.
 Require Import gcd.
 Require Import modprime.
 Require Import order.
+Require Import compat.
 
 (**
    For all numbers q in natlist qlist: 1 is a linear combination

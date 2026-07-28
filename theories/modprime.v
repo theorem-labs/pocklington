@@ -35,6 +35,7 @@ Require Import divides.
 Require Import prime.
 Require Import modulo.
 Require Import gcd.
+Require Import compat.
 
 Lemma prime_div_or_gcd1 :
  forall (p : nat) (a : Z),

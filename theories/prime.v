@@ -31,6 +31,7 @@ Require Import dec.
 Require Import divides.
 Require Import modulo.
 Require Import list.
+Require Import compat.
 
 
 (** * Primality on nat *)

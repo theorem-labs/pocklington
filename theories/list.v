@@ -28,6 +28,7 @@ Require Import EqNat.
 
 Require Import dec.
 Require Import natZ.
+Require Import compat.
 
 (** * Polymorphic lists *)
 
@@ -315,7 +316,7 @@ Qed.
 Fixpoint zdrop (x : Z) (l : Zlist) {struct l} : Zlist :=
   match l with
   | Nil => Nil Z
-  | Cons h t => if Zeq_bool x h then t else Cons Z h (zdrop x t)
+  | Cons h t => if Z.eqb x h then t else Cons Z h (zdrop x t)
   end.
 
 Lemma zdrop_head_eq :
